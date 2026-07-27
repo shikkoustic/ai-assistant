@@ -1,9 +1,11 @@
 .env
 .venv/
 chroma_db/
+doc_meta/
 __pycache__/
 *.pyc
 *.pyo
 .pytest_cache/
 node_modules/
 frontend/dist/
+.claude/
